@@ -10,3 +10,5 @@ id1[Main]-->id2["var book = new Book"];
 id1-->id3["foo()"];
 id3-->Output
 ```
+
+![wassup sass](http://paulirish.com/i/ba2700.png)
