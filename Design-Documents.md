@@ -1,7 +1,7 @@
 //Here the scrum master and the Developer will write a description of the discussed plan of design for the project. Taking note to write information about multi sprint goals and functionality (as needed), and break down the sprints into workable portions. A Basic design diagram will go here, probably made through [Mermaid](https://knsv.github.io/mermaid/#mermaid). Any diagrams drawn and shared will have their Mermaid code posted as well so potentially needed changes can be made to the diagram. Other details about the design of the project will be kept here as well. 
 
 Example Diagram. 
-![Example-Diagram](http://imgur.com/a/UDFg3)
+![Example-Diagram](http://i.imgur.com/xKtLpV6.png)
 
 Diagram Code:
 ```
@@ -10,5 +10,3 @@ id1[Main]-->id2["var book = new Book"];
 id1-->id3["foo()"];
 id3-->Output
 ```
-
-![wassup sass](http://paulirish.com/i/ba2700.png)
